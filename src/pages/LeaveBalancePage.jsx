@@ -8,7 +8,8 @@ export default function LeaveBalancePage() {
     <main className="page-container">
       <header className="page-header">
         <p className="eyebrow">Employee Self Service</p>
-        <h1>Leave Balance Portal</h1>
+        <h1>My Leave Portal</h1>
+
         <p>Practice project using React, Redux Toolkit, and Redux Thunk.</p>
       </header>
 
